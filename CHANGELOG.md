@@ -5,6 +5,27 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.1.0] — 2026-12-15
+
+Brings the repository in line with the script in use (last edited July 2026).
+
+### Added
+- Daily Task Update and Next Working Day Plan summary block
+- Coloured status badges (`STATUS_COLORS`) and `THEME` settings
+- `companyName`, `reportTitle`, `dataStartRow`, `dailyUpdateCell`, `nextPlanCell` settings
+
+### Changed
+- Sheet tab is now `Tasks`; data starts at row 5 in columns A–F
+- Full-width email layout with a red header
+- Setup guide moved to `docs/setup-guide.html` and updated
+- `gitignore` renamed to `.gitignore`
+
+### Removed
+- "Done By" column
+- `In-depth Script.gs` and `Sheet Script.gs`, replaced by `Code.gs`
+
+---
+
 ## [1.0.0] — 2026-05-15
 
 ### Added
@@ -39,7 +60,4 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
-<!-- Unreleased changes go here before the next version tag -->
-## [Unreleased]
 
-_(nothing yet)_
